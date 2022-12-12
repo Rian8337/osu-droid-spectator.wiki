@@ -2,3 +2,4 @@ This page lists all limitations that the spectator client has.
 
 - Preview is always fixed to 4-players format due to the development focus of the spectator client (for osu!droid 14th Discord Tournament). This may be fixed in the future.
 - Preview may not be updated if the browser tab is not displayed on-screen. This is a limitation exposed by the browser and is something that cannot be fixed.
+- Overall UI may be jank when accessed via mobile. This may be fixed in the future.
