@@ -10,4 +10,4 @@ In this section, we will break the UI down into multiple pieces to better unders
 | 4 | Add Local Beatmapset Button | Allows you to add a beatmapset from your device. This can be used to load beatmaps that are not available in Sayobot. You can also use this feature to preload beatmaps into the beatmap cache. |
 | 5 | Pre-download Beatmapset Button | Allows you to download beatmaps in advance from Sayobot. This can be used to preload beatmaps into the beatmap cache. |
 | 6 | Display ScoreV2 Checkbox | Ticking this box will display the score of players and team total scores in ScoreV2 algorithm. |
-| 7 | Fullscreen Button | Puts your screen into fullscreen. |
+| 7 | Fullscreen Button | Puts the preview into fullscreen. |
