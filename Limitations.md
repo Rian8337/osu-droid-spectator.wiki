@@ -5,3 +5,4 @@ This page lists all limitations that the spectator client has.
 - Spectating an ongoing round does not work. Support for this may be added in the future.
 - Overall UI may be jank when accessed via mobile. This may be fixed in the future.
 - Beatmap cache will be different when building from source versus accessing via website. This is intended from the database architecture used by the application (IndexedDB).
+- Not all win conditions from the multiplayer system are currently supported. Only ScoreV1 and ScoreV2 win conditions are supported.
