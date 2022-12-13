@@ -1,4 +1,4 @@
-The spectator client is a web-based application which you can access [here](actually_insert_link_lol). To get it to work, you need to open a multiplayer room using `/multiplayer create` first.
+To get the spectator client to work, you need to open a multiplayer room using `/multiplayer create` first.
 
 Once you open the application, you will be prompted to enter the ID of the multiplayer room:
 
